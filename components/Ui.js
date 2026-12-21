@@ -1,0 +1,4 @@
+import Link from 'next/link';
+export const Head=({k,t,s})=><div className="text-center px-5 py-8"><p className="tracking-[.3em] text-sm text-gold uppercase">{k}</p><h1 className="title">{t}</h1><p className="italic text-2xl">{s}</p><div className="rule">❀</div></div>;
+export const Cta=({href='/contact',children})=><div className="text-center py-10"><Link href={href} className="btn">{children} →</Link></div>;
+export const Cards=({items})=><div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto px-5">{items.map(s=><div data-reveal key={s.slug}><Link href={`/services/${s.slug}`} className="card block bg-white/60 rounded-t-[8rem] rounded-b-xl overflow-hidden border border-champagne"><img src={`/img/${s.img}.jpg`} alt={s.name} loading="lazy" className="h-72 w-full object-cover"/><h3 className="text-2xl text-center py-4">{s.name}</h3></Link></div>)}</div>;

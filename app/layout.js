@@ -1,0 +1,4 @@
+import './globals.css';
+import Chrome from '@/components/Chrome';
+export const metadata={title:{default:'Rangvirasat | Luxury Wedding Decor & Events',template:'%s | Rangvirasat'},description:'Traditions. Beautifully Designed. Wedding decor, event management, 3D design and experiences.'};
+export default function Layout({children}){return <html lang="en"><head><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap"/></head><body><div className="loader" aria-hidden="true"><img src="/img/logo.jpg" alt=""/></div><Chrome/><main>{children}</main><footer className="text-center border-t border-champagne py-8 px-4">Rangvirasat · Traditions. Beautifully Designed.<br/><a href="tel:+917014435166">+91 7014435166</a> · <a href="mailto:Rangvirasatdecor@gmail.com">Rangvirasatdecor@gmail.com</a></footer></body></html>}
